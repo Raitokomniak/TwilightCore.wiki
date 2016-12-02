@@ -1,5 +1,7 @@
 **State:** In development
+
 **Development version:** 0.0.9 (Pre-alpha)
+
 **Contributors:** Raitokomniak
 
 # What is Twilight Core?
