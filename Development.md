@@ -36,3 +36,4 @@
 ### Audiovisual
 * Character sketches
 * Stage music prototype
+* Basic physics based animation handling
