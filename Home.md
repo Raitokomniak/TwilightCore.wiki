@@ -1,3 +1,7 @@
+**State:** In development
+**Development version:** 0.0.9 (Pre-alpha)
+**Contributors:** Raitokomniak
+
 # What is Twilight Core?
 Twilight Core is a shmup (shoot'em up) game project started in April 2016 with a lighthearted tone and strong mythological motifs.
 
