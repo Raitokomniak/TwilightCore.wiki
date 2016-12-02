@@ -22,6 +22,7 @@
 * Player attack
 * Player Core passive abilities
 * Player Core active ability
+* Player shoot upgrade
 * Point collection
 
 ### Enemies
