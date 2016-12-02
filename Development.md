@@ -16,12 +16,14 @@
 * Keyboard-responsive menus
 * Pause handler
 * Basic scoring system
+
 ### Player
 * Player movement
 * Player attack
 * Player Core passive abilities
 * Player Core active ability
 * Point collection
+
 ### Enemies
 * Enemy wave creation and customization
 * Enemy movement pattern creation and customization
@@ -29,6 +31,7 @@
 * Bullet movement pattern creation and base customization
 * Mid-boss processing
 * Boss processing
+
 ### Audiovisual
 * Character sketches
 * Stage music prototype
