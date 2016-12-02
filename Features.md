@@ -1,0 +1,2 @@
+# Style of the game
+This game is designed to resemble a danmaku (bullet curtain) type of game. Much of the gameplay relies on surviving the curtain while powering up the character by collecting various points. Additionally the player special weapons can be upgraded to improve basic shooting attributes and the damage done by the special attacks (bombs).
