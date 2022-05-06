@@ -3,7 +3,7 @@ Twilight Core is a Unity project for a shoot'em up game started in April 2016.
 
 **State:** In development
 
-**Started in:** April 2016 - November 2016, April 2022
+**Started in:** April 2016 - November 2016, cont. April 2022
 
 **Contributors:** Raitokomniak
 
