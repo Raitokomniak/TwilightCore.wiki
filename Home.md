@@ -1,9 +1,7 @@
 # What is Twilight Core?
-Twilight Core is a shmup (shoot'em up) game project started in April 2016 with a lighthearted tone and strong mythological motifs.
+Twilight Core is a Unity project for a shoot'em up game started in April 2016. The game displays a lighthearted tone and strong mythological motifs.
 
 **State:** In development
-
-**Development version:** 0.0.9 (Pre-alpha)
 
 **Started in:** April 2016
 
@@ -12,7 +10,9 @@ Twilight Core is a shmup (shoot'em up) game project started in April 2016 with a
 ***
 
 ## How did it start?
-As a novice Unity developer and a fan of the Touhou Project series I wanted to experiment on how to build a shmup game. After building the bare minimum of mechanics to satisfy my curiosity I laid the project down in order to do something else. The project resurfaced in November when I was building my CV and I continued building upon it.
+In April 2016 as a novice Unity developer and a fan of the Touhou Project (a series of ShMUp games) I wanted to try and build the bare minimum requirements for a ShMUp game. After succeeding in that, I laid the project down until November 2016 when I got the itch to continue building on top of what I had made. Version 0.1.0 featured one whole stage and a gameplay time of 4-5 minutes.
 
-## What's the story?
-The game tells a story of a lighthearted and witty main character whose world has been invaded by Asuras from another realm. The presence of the invaders have eradicated sunset and sunrise completely, so the main character follows one of them to the source to find out why. The pursuit takes her to a land of powerful deities, and a revelation of a devastating plan including a mystical object that she will have to get back... the Twilight Core.
+In 2022 I decided to pick up this project again since I saw some potential in it to finish it.
+
+## What's the story premise?
+Every world has its own Chandra, a guardian of its solar rhythm. Soma is a Chandra of this world, tasked to guard the Day, Night, and Twilight Cores, all responsible for the phases of the day. Soma is also an avid pumpkin farmer and developed the hobby to battle her daily monotony. One day she thought “I wonder if my pumpkins grew a bit fatter if the day lasted just a tiny bit longer” and decided not to activate the Twilight Core that night. As she was crawling on the ground in her pumpkin patch measuring her pumpkins, her hat fell off and the Twilight Core rolled out. In that instant an Asura appeared from the nearby woods and snatched the core, running off. Soma grabbed her broom and her Day and Night cores and set off in pursuit. She couldn't imagine what an asura would do with a Twilight Core...
