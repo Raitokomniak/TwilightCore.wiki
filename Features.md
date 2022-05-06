@@ -5,8 +5,8 @@ This game is a danmaku (bullet curtain shoot 'em up) game. Much of the gameplay 
 ##Combat
 Player is able to continuously shoot upwards approx. 10 bullets per seconds
 
-###Core 
+### Core 
 Core is a weapon that has passive abilities (shooting power and score multiplication) and an active ability (bomb). When the bomb is used or the player is hit the Core bar depletes and the Core powers down.
 
-###Focus Mode:
+### Focus Mode:
 Changes the core in use from Day Core to Night Core and the passive abilities that come with the core (magnetic point collection, slower movement speed for accurate dodging)
