@@ -1,5 +1,5 @@
 # What is Twilight Core?
-Twilight Core is a Unity project for a shoot'em up game started in April 2016. The game displays a lighthearted tone and strong mythological motifs.
+Twilight Core is a Unity project for a shoot'em up game started in April 2016.
 
 **State:** In development
 
